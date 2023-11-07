@@ -4,7 +4,9 @@ IT PROVIDES REAL-TIME TECHNICIANS TASKS TRACKING.
 IT PROVIDES GROUB AUTHENTICATION AS THE TECHNICIANS 
 CAN ONLY VIEW THEIR TASKS BUT THE IT SECTION BOSSES CAN 
 ASSIGN TASKS TO THEM.APPLICATION WAS DESIGNED USING 
-there is also a todo fragment where u can simply add the tasks you don't want to forget doing itd
+there is also a todo fragment where u can simply add the tasks you don't want to forget doing it
+
+
 FIREBASE FIRESTORE
 ![1](https://github.com/mennaMohamedY/BA_technician/assets/62669827/0ba54226-1423-468f-a513-5b86b5a58c4d)
 ![2](https://github.com/mennaMohamedY/BA_technician/assets/62669827/35f11f72-4816-4993-b80b-7aec3f6e6573)
